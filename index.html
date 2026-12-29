@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Jhon Jairo Quenta Quisocala — Diseño UX/UI, análisis de datos y soporte tecnológico. Estudiante de Ingeniería de Sistemas de Información (UPC).">
+  <meta name="author" content="Jhon Jairo Quenta Quisocala">
+  <meta property="og:title" content="Jhon Quenta — UX/UI, Datos y Soporte">
+  <meta property="og:description" content="Portafolio profesional: diseño UX/UI en Figma, análisis de datos y mejora de procesos.">
+  <meta property="og:type" content="website">
+  <title>Jhon Quenta — UX/UI · Datos · Soporte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%232dd4bf' text-anchor='middle'>JQ</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Inicio">
+        <span class="logo-mark">JQ</span>
+        <span class="logo-text">Jhon Quenta</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacion">Formación</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="pill"><span class="dot"></span> Disponible para oportunidades · 2026</span>
+          <h1>Hola, soy <span class="gradient-text">Jhon Quenta</span></h1>
+          <p class="hero-role">Diseño UX/UI <span>·</span> Análisis de datos <span>·</span> Soporte tecnológico</p>
+          <p class="hero-desc">
+            Estudiante de 10.° ciclo de Ingeniería de Sistemas de Información (UPC), con experiencia
+            preprofesional en diseño de interfaces en Figma, automatización de inventarios y mejora
+            de procesos. Me gusta convertir problemas reales en soluciones claras y medibles.
+          </p>
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+            <a href="assets/CV_Jhon_Quenta.docx" class="btn btn-outline" download>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Descargar CV
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/jhon-jairo-quenta-quisocala-69ba5b323/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="https://github.com/Gounter34" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3z"/></svg>
+            </a>
+            <a href="mailto:jhonqug15@gmail.com" aria-label="Correo" title="Correo">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="profile-card">
+            <div class="profile-top">
+              <div class="avatar">JQ</div>
+              <div>
+                <strong>Jhon Quenta</strong>
+                <span>UX/UI &amp; Datos</span>
+              </div>
+            </div>
+            <div class="mini-chart">
+              <div class="bar" style="--h:45%"></div>
+              <div class="bar" style="--h:65%"></div>
+              <div class="bar" style="--h:50%"></div>
+              <div class="bar" style="--h:82%"></div>
+              <div class="bar" style="--h:70%"></div>
+              <div class="bar" style="--h:95%"></div>
+            </div>
+            <div class="profile-tags">
+              <span>Figma</span><span>SQL</span><span>Power BI</span><span>Java</span>
+            </div>
+          </div>
+          <div class="float-card float-1">
+            <span class="float-icon">✦</span>
+            <div><strong>+300 h</strong><small>de práctica preprofesional</small></div>
+          </div>
+          <div class="float-card float-2">
+            <span class="float-icon">◈</span>
+            <div><strong>6+ proyectos</strong><small>en GitHub</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Sobre mí</span>
+          <h2>Perfil híbrido entre diseño, datos y tecnología</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Soy estudiante de <strong>Ingeniería de Sistemas de Información</strong> en la UPC (10.° ciclo),
+              con experiencia preprofesional en <strong>diseño UX/UI</strong>, automatización de datos y soporte
+              tecnológico. Trabajo con Figma para wireframes, prototipos interactivos, componentes
+              reutilizables y sistemas de diseño.
+            </p>
+            <p>
+              Complemento el diseño con <strong>SQL, Excel intermedio y Power BI básico</strong> para gestionar,
+              analizar y visualizar información. También tengo bases de desarrollo web (Java, Spring Boot,
+              Angular, TypeScript) y metodologías ágiles con Scrum.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <strong>Diseño centrado en el usuario</strong>
+                <span>Interfaces responsivas, flujos navegables y validaciones.</span>
+              </div>
+              <div class="highlight">
+                <strong>Mejora de procesos</strong>
+                <span>Kardex digital, respaldos automáticos y optimización de red.</span>
+              </div>
+              <div class="highlight">
+                <strong>Liderazgo y coordinación</strong>
+                <span>Planificación semanal y seguimiento de tareas de equipo.</span>
+              </div>
+            </div>
+          </div>
+          <aside class="about-card reveal">
+            <h3>Datos rápidos</h3>
+            <ul class="facts">
+              <li><span>Ubicación</span><strong>Perú</strong></li>
+              <li><span>Teléfono</span><strong>+51 997 008 478</strong></li>
+              <li><span>Correo</span><strong>jhonqug15@gmail.com</strong></li>
+              <li><span>Universidad</span><strong>UPC</strong></li>
+              <li><span>Inglés</span><strong>Intermedio (lectura técnica)</strong></li>
+              <li><span>Disponibilidad</span><strong>Prácticas / Junior</strong></li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary btn-block">Hablemos</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Trayectoria</span>
+          <h2>Experiencia preprofesional</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Colíder del equipo de Diseño Web</h3>
+                  <span class="company">DevDatep Consulting E.I.R.L.</span>
+                </div>
+                <span class="date">May 2026 — Ago 2026 · 335 h</span>
+              </div>
+              <ul>
+                <li>Coordiné la planificación semanal, asignación y seguimiento de tareas del equipo, articulando avances con Documentación, Desarrollo Rápido de Aplicaciones y Gerencia.</li>
+                <li>Transformé épicas, historias de usuario y criterios de aceptación en interfaces responsivas y prototipos funcionales en Figma.</li>
+                <li>Creé y documenté componentes reutilizables, flujos navegables, validaciones y escenarios de error para asegurar consistencia entre diseño e implementación.</li>
+              </ul>
+              <div class="tags">
+                <span>Figma</span><span>Prototipado</span><span>Design System</span><span>Scrum</span><span>Liderazgo</span>
+              </div>
+              <p class="project-ref">Proyectos: Arena Free, Capacitación y SCRUM.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3>Soporte tecnológico y mejora de procesos internos</h3>
+                  <span class="company">Polarizados Luminar</span>
+                </div>
+                <span class="date">Feb 2026 — May 2026 · 360 h</span>
+              </div>
+              <ul>
+                <li>Automaticé el control de inventarios y costos mediante un Kardex digital en Excel.</li>
+                <li>Realicé mantenimiento de equipos, optimicé la conectividad del plotter y la red local, e implementé respaldos automáticos en la nube.</li>
+                <li>Prototipé en Figma una landing page para el catálogo de servicios de la empresa.</li>
+              </ul>
+              <div class="tags">
+                <span>Excel</span><span>Automatización</span><span>Redes</span><span>Respaldos</span><span>Figma</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Portafolio</span>
+          <h2>Proyectos destacados</h2>
+          <p>Una selección de proyectos personales, académicos y de diseño. Filtra por área para explorar.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="ux">UX/UI</button>
+          <button class="filter" data-filter="data">Datos</button>
+          <button class="filter" data-filter="dev">Desarrollo</button>
+          <button class="filter" data-filter="apps">Apps</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal" data-category="ux dev">
+            <div class="project-thumb thumb-1">
+              <span class="project-badge">UX/UI</span>
+              <div class="mock-ui">
+                <div class="mock-bar"></div>
+                <div class="mock-row"><span></span><span></span><span></span></div>
+                <div class="mock-row wide"><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Arena Free — Diseño Web</h3>
+              <p>Interfaces responsivas y prototipos funcionales en Figma a partir de épicas, historias de usuario y criterios de aceptación.</p>
+              <div class="tags"><span>Figma</span><span>Prototipado</span><span>Responsive</span></div>
+              <span class="project-meta">Experiencia en DevDatep Consulting</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ux">
+            <div class="project-thumb thumb-2">
+              <span class="project-badge">UX/UI</span>
+              <div class="mock-ui">
+                <div class="mock-bar"></div>
+                <div class="mock-grid"><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Sistema de diseño y componentes</h3>
+              <p>Creación y documentación de componentes reutilizables, flujos navegables, validaciones y escenarios de error en Figma.</p>
+              <div class="tags"><span>Design System</span><span>Figma</span><span>Usabilidad</span></div>
+              <span class="project-meta">Experiencia en DevDatep Consulting</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ux">
+            <div class="project-thumb thumb-3">
+              <span class="project-badge">UX/UI</span>
+              <div class="mock-ui">
+                <div class="mock-bar"></div>
+                <div class="mock-row"><span></span><span></span></div>
+                <div class="mock-row wide"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Landing page — Polarizados Luminar</h3>
+              <p>Prototipo en Figma de una landing page para el catálogo de servicios de la empresa, enfocada en claridad y conversión.</p>
+              <div class="tags"><span>Figma</span><span>Landing Page</span><span>Wireframes</span></div>
+              <span class="project-meta">Experiencia en Polarizados Luminar</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="data ux">
+            <div class="project-thumb thumb-4">
+              <span class="project-badge">Datos</span>
+              <div class="mock-chart">
+                <span style="--h:40%"></span><span style="--h:62%"></span><span style="--h:48%"></span><span style="--h:85%"></span><span style="--h:70%"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Kardex digital en Excel</h3>
+              <p>Automatización del control de inventarios y costos para la operación diaria, reduciendo el trabajo manual y los errores de registro.</p>
+              <div class="tags"><span>Excel</span><span>Inventarios</span><span>Automatización</span></div>
+              <span class="project-meta">Experiencia en Polarizados Luminar</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dev data">
+            <div class="project-thumb thumb-5">
+              <span class="project-badge">Desarrollo</span>
+              <div class="mock-code">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>App web de inventarios</h3>
+              <p>Modelo relacional en PostgreSQL, lógica de negocio con Java y Spring, documentación con Swagger y trabajo ágil con Scrum.</p>
+              <div class="tags"><span>PostgreSQL</span><span>Java</span><span>Spring</span><span>Swagger</span></div>
+              <span class="project-meta">Proyecto académico · UPC</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="dev">
+            <div class="project-thumb thumb-6">
+              <span class="project-badge">Desarrollo</span>
+              <div class="mock-code">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Sistema web de gestión de tareas</h3>
+              <p>API REST con Java y Spring Boot, base de datos MySQL, frontend en Angular y TypeScript; control de versiones con Git/GitHub y pruebas con Postman.</p>
+              <div class="tags"><span>Spring Boot</span><span>Angular</span><span>TypeScript</span><span>MySQL</span><span>REST</span></div>
+              <span class="project-meta">Proyecto académico · UPC</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps dev">
+            <div class="project-thumb thumb-7">
+              <span class="project-badge">App</span>
+              <div class="mock-ui tv">
+                <div class="mock-screen"></div>
+                <div class="mock-dpad"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AnimeTV</h3>
+              <p>Aplicación nativa para Android TV con cinco fuentes de anime incluidas y navegación con mando. Beta para ARM32 y ARM64.</p>
+              <div class="tags"><span>Android TV</span><span>HTML</span><span>Beta</span></div>
+              <a class="project-link" href="https://github.com/Gounter34/AnimeTV" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps dev">
+            <div class="project-thumb thumb-8">
+              <span class="project-badge">App</span>
+              <div class="mock-ui">
+                <div class="mock-bar"></div>
+                <div class="mock-row"><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Convertor Manga XTC para Xteink X4</h3>
+              <p>Conversor local de manga CBZ, CBR y PDF a formato XTC para el dispositivo Xteink X4. Licencia MIT.</p>
+              <div class="tags"><span>JavaScript</span><span>Herramienta local</span><span>MIT</span></div>
+              <a class="project-link" href="https://github.com/Gounter34/Convertor-Manga-XTC-for-Xteink-X4" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps dev">
+            <div class="project-thumb thumb-9">
+              <span class="project-badge">App</span>
+              <div class="mock-code">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>OngakuDownloader</h3>
+              <p>Descargador local de playlists de YouTube y YouTube Music con portadas y letras.</p>
+              <div class="tags"><span>Python</span><span>Automatización</span><span>Multimedia</span></div>
+              <a class="project-link" href="https://github.com/Gounter34/OngakuDownloader" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps dev">
+            <div class="project-thumb thumb-10">
+              <span class="project-badge">App</span>
+              <div class="mock-ui">
+                <div class="mock-screen"></div>
+                <div class="mock-row"><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Mapeador Control TV</h3>
+              <p>App para Android TV que reasigna los botones de color del control a Atrás y Volumen mediante un servicio de accesibilidad. Incluye APK.</p>
+              <div class="tags"><span>Java</span><span>Android TV</span><span>Accesibilidad</span></div>
+              <a class="project-link" href="https://github.com/Gounter34/Mapeador-Control-TV" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="apps dev">
+            <div class="project-thumb thumb-11">
+              <span class="project-badge">App</span>
+              <div class="mock-row"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <h3>NovelVoice</h3>
+              <p>Prototipo local de clonación de voz y narración de EPUB en español. Actualmente en pausa.</p>
+              <div class="tags"><span>JavaScript</span><span>Audio</span><span>EPUB</span></div>
+              <a class="project-link" href="https://github.com/Gounter34/NovelVoice" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section section-alt" id="habilidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Herramientas</span>
+          <h2>Habilidades y tecnologías</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon ux">✦</div>
+            <h3>Diseño UX/UI</h3>
+            <ul>
+              <li>Figma (intermedio)</li>
+              <li>Wireframes y mockups</li>
+              <li>Prototipado interactivo</li>
+              <li>Diseño responsivo</li>
+              <li>Componentes y sistemas de diseño</li>
+              <li>Usabilidad</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon data">◈</div>
+            <h3>Análisis de datos</h3>
+            <ul>
+              <li>SQL (MySQL, PostgreSQL, SQL Server básico)</li>
+              <li>Excel intermedio</li>
+              <li>Power BI básico</li>
+              <li>Python básico</li>
+              <li>Modelado relacional</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon dev">⌘</div>
+            <h3>Desarrollo y metodologías</h3>
+            <ul>
+              <li>Java · Spring Boot</li>
+              <li>Angular · TypeScript</li>
+              <li>HTML · APIs REST</li>
+              <li>Git / GitHub</li>
+              <li>Scrum</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMACIÓN -->
+    <section class="section" id="formacion">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Formación</span>
+          <h2>Educación y certificaciones</h2>
+        </div>
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <span class="edu-icon">🎓</span>
+            <div>
+              <h3>Ingeniería de Sistemas de Información</h3>
+              <p class="edu-place">Universidad Peruana de Ciencias Aplicadas (UPC)</p>
+              <p class="edu-date">10.° ciclo · en curso · 2026</p>
+            </div>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-icon">📜</span>
+            <div>
+              <h3>Cursos certificados</h3>
+              <ul class="cert-list">
+                <li>Excel Skills for Business — Macquarie University</li>
+                <li>Technical Support Fundamentals — Google</li>
+                <li>Operating Systems and Networking — Google</li>
+                <li>Git y GitHub</li>
+                <li>Scrum Fundamentals</li>
+              </ul>
+            </div>
+          </article>
+          <article class="edu-card reveal">
+            <span class="edu-icon">🌐</span>
+            <div>
+              <h3>Idiomas</h3>
+              <p class="edu-place">Español — nativo</p>
+              <p class="edu-place">Inglés — intermedio, con énfasis en lectura técnica y comprensión escrita</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2>¿Tienes una oportunidad o proyecto en mente?</h2>
+          <p>Estoy disponible para prácticas, puestos junior y proyectos freelance de UX/UI, análisis de datos o soporte tecnológico.</p>
+          <div class="contact-actions">
+            <a href="mailto:jhonqug15@gmail.com" class="btn btn-primary">Enviar correo</a>
+            <button class="btn btn-outline" id="copy-email" data-email="jhonqug15@gmail.com">Copiar correo</button>
+            <a href="https://www.linkedin.com/in/jhon-jairo-quenta-quisocala-69ba5b323/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          </div>
+          <div class="contact-info">
+            <span>📞 +51 997 008 478</span>
+            <span>✉️ jhonqug15@gmail.com</span>
+            <span>📍 Perú</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Jhon Jairo Quenta Quisocala. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Gounter34" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/jhon-jairo-quenta-quisocala-69ba5b323/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:jhonqug15@gmail.com">Correo</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
