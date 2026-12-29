@@ -216,22 +216,25 @@ def build():
     bullet(doc, "sitio web estático responsive (HTML, CSS y JavaScript) con filtros de proyectos, línea de tiempo "
                 "y descarga de CV; publicado en GitHub Pages.", bold_lead="Diseñé y desarrollé un ")
 
-    entry_line(doc, "Aplicación web de inventarios — Proyecto académico UPC", "2026")
-    bullet(doc, "modelo relacional en PostgreSQL y lógica de negocio con Java/Spring; documentación de API con "
-                "Swagger y trabajo ágil con Scrum.", bold_lead="Implementé el ")
+    entry_line(doc, "Aplicaciones y herramientas personales — GitHub", "2026")
+    bullet(doc, "aplicación de escritorio para Windows que traduce EPUB, convierte PDF a EPUB refluible y "
+                "optimiza libros para lectores de tinta electrónica, con revisión de índice y OCR (Python; AGPL-3.0).",
+           bold_lead="NovelaEPUB: ")
+    bullet(doc, "convierte EPUB en audiolibros y videos narrados con voces naturales de Microsoft Edge y Windows, "
+                "con perfiles de voz, reparto por personaje y exportación por lotes (Python, JavaScript; GPL-3.0).",
+           bold_lead="Novelist TTS: ")
+    bullet(doc, "aplicación nativa para Android TV con cinco fuentes de anime y navegación con mando "
+                "(beta ARM32 y ARM64).", bold_lead="AnimeTV: ")
+    bullet(doc, "app para Android TV que reasigna los botones de color del control a Atrás y Volumen mediante "
+                "un servicio de accesibilidad (Java).", bold_lead="Mapeador Control TV: ")
 
-    entry_line(doc, "Sistema web de gestión de tareas — Proyecto académico UPC", "2026")
+    entry_line(doc, "Sistema web de gestión de tareas — Proyecto académico UPC", "2024")
     bullet(doc, "API REST con Java y Spring Boot, base de datos MySQL y frontend en Angular y TypeScript; "
                 "control de versiones con Git/GitHub y pruebas con Postman.", bold_lead="Desarrollé una ")
 
-    entry_line(doc, "Aplicaciones y herramientas personales — GitHub", "2026")
-    bullet(doc, "aplicación nativa para Android TV con cinco fuentes de anime y navegación con mando "
-                "(beta ARM32 y ARM64).", bold_lead="AnimeTV: ")
-    bullet(doc, "conversor local de manga CBZ, CBR y PDF a XTC para Xteink X4 (JavaScript, licencia MIT) y "
-                "OngakuDownloader (Python), descargador de playlists de YouTube y YouTube Music con portadas y letras.",
-           bold_lead="Convertor Manga XTC: ")
-    bullet(doc, "app para Android TV que reasigna los botones de color del control a Atrás y Volumen mediante "
-                "un servicio de accesibilidad.", bold_lead="Mapeador Control TV: ")
+    entry_line(doc, "Aplicación web de inventarios — Proyecto académico UPC", "2023")
+    bullet(doc, "modelo relacional en PostgreSQL y lógica de negocio con Java/Spring; documentación de API con "
+                "Swagger y trabajo ágil con Scrum.", bold_lead="Implementé el ")
 
     # ---------- HABILIDADES ----------
     heading(doc, "HABILIDADES")

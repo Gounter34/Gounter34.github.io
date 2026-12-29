@@ -227,6 +227,8 @@ img { max-width: 100%; display: block; }
 .thumb-9 { background: linear-gradient(135deg, #4c1d95, #ec4899); }
 .thumb-10 { background: linear-gradient(135deg, #0c4a6e, #38bdf8); }
 .thumb-11 { background: linear-gradient(135deg, #365314, #a3e635); }
+.thumb-12 { background: linear-gradient(135deg, #0f766e, #f59e0b); }
+.thumb-13 { background: linear-gradient(135deg, #4c1d95, #f43f5e); }
 .project-badge {
   position: absolute; top: 14px; left: 14px; font-size: .72rem; font-weight: 700; letter-spacing: .5px;
   background: rgba(7,11,20,.72); color: #fff; padding: 5px 10px; border-radius: 999px;
