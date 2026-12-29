@@ -8,13 +8,31 @@
   /* Header con fondo al hacer scroll + botón volver arriba */
   const header = document.getElementById('header');
   const backToTop = document.getElementById('back-to-top');
-  const onScroll = () => {
+  let headerScrolled = false;
+  let topShown = false;
+  let ticking = false;
+  const updateScrollUI = () => {
     const y = window.scrollY;
-    if (header) header.classList.toggle('scrolled', y > 20);
-    if (backToTop) backToTop.classList.toggle('show', y > 500);
+    const shouldScroll = y > 20;
+    if (header && shouldScroll !== headerScrolled) {
+      headerScrolled = shouldScroll;
+      header.classList.toggle('scrolled', shouldScroll);
+    }
+    const shouldShowTop = y > 500;
+    if (backToTop && shouldShowTop !== topShown) {
+      topShown = shouldShowTop;
+      backToTop.classList.toggle('show', shouldShowTop);
+    }
+    ticking = false;
+  };
+  const onScroll = () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateScrollUI);
+    }
   };
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  updateScrollUI();
 
   if (backToTop) {
     backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));

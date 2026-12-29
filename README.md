@@ -9,8 +9,12 @@ portafolio/
 ├── index.html              # Página principal
 ├── css/styles.css          # Estilos
 ├── js/main.js              # Menú móvil, filtros, scrollspy, copiar correo
+├── scripts/build_cv.py     # Genera el CV en formato Harvard (docx)
 └── assets/
-    └── CV_Jhon_Quenta.docx # CV descargable
+    ├── CV_Jhon_Quenta.pdf  # CV descargable (PDF, 1 página)
+    ├── CV_Jhon_Quenta.docx # CV editable (Word)
+    ├── og-image.png        # Miniatura para compartir en redes
+    └── linkedin-banner.png # Banner de LinkedIn
 ```
 
 ## Ver en local
@@ -37,6 +41,6 @@ Las rutas del sitio son relativas, así que funcionan en ambas opciones.
 
 ## Actualizar
 
-- Reemplaza `assets/CV_Jhon_Quenta.docx` cuando actualices tu CV.
+- Edita y regenera el CV con `python scripts/build_cv.py` (actualiza `assets/CV_Jhon_Quenta.docx` y la copia en `Downloads`). Exporta el PDF y reemplaza `assets/CV_Jhon_Quenta.pdf`.
 - Edita los textos directamente en `index.html`.
 - Para publicar cambios: `git add .`, `git commit -m "..."`, `git push`.
