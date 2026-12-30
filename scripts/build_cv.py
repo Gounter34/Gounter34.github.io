@@ -171,7 +171,7 @@ def build():
     para(doc,
          "Estudiante de 10.º ciclo de Ingeniería de Sistemas de Información (UPC), con 695 horas de experiencia "
          "preprofesional en diseño UX/UI, automatización de datos y soporte tecnológico. Diseño interfaces "
-         "responsivas, prototipos interactivos y sistemas de componentes en Figma; gestiono y analizo información "
+         "responsive, prototipos interactivos y sistemas de componentes en Figma; gestiono y analizo información "
          "con SQL, Excel intermedio y Power BI básico. Combino visión de producto, bases de datos relacionales y "
          "metodologías ágiles (Scrum), con experiencia coordinando equipos multidisciplinarios.",
          size=8.8, after=1)
@@ -217,16 +217,18 @@ def build():
                 "y descarga de CV; publicado en GitHub Pages.", bold_lead="Diseñé y desarrollé un ")
 
     entry_line(doc, "Aplicaciones y herramientas personales — GitHub", "2026")
-    bullet(doc, "aplicación de escritorio para Windows que traduce EPUB, convierte PDF a EPUB refluible y "
-                "optimiza libros para lectores de tinta electrónica, con revisión de índice y OCR (Python; AGPL-3.0).",
-           bold_lead="NovelaEPUB: ")
-    bullet(doc, "convierte EPUB en audiolibros y videos narrados con voces naturales de Microsoft Edge y Windows, "
-                "con perfiles de voz, reparto por personaje y exportación por lotes (Python, JavaScript; GPL-3.0).",
-           bold_lead="Novelist TTS: ")
     bullet(doc, "aplicación nativa para Android TV con cinco fuentes de anime y navegación con mando "
-                "(beta ARM32 y ARM64).", bold_lead="AnimeTV: ")
+                "(ARM32 y ARM64).", bold_lead="AnimeTV: ")
+    bullet(doc, "conversor local de manga CBZ, CBR y PDF a XTC para Xteink X4 (JavaScript, licencia MIT).",
+           bold_lead="Convertor Manga XTC: ")
+    bullet(doc, "convierte EPUB en audiolibros y videos narrados con Microsoft Edge, Windows Natural Local, "
+                "Chrome y Fish Audio. Windows 10/11 (Python, JavaScript).", bold_lead="Novelist TTS: ")
+    bullet(doc, "traductor de EPUB, PDF a EPUB, optimizador y más funciones para lectores de tinta electrónica "
+                "(Python).", bold_lead="NovelaEPUB: ")
+    bullet(doc, "descargador de playlists de YouTube y YouTube Music con portadas y letras (Python).",
+           bold_lead="OngakuDownloader: ")
     bullet(doc, "app para Android TV que reasigna los botones de color del control a Atrás y Volumen mediante "
-                "un servicio de accesibilidad (Java).", bold_lead="Mapeador Control TV: ")
+                "un servicio de accesibilidad.", bold_lead="Mapeador Control TV: ")
 
     entry_line(doc, "Sistema web de gestión de tareas — Proyecto académico UPC", "2024")
     bullet(doc, "API REST con Java y Spring Boot, base de datos MySQL y frontend en Angular y TypeScript; "
